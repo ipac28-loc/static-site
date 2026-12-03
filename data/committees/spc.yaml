@@ -11,10 +11,6 @@ chairs:
     avatar: "/img/sakamoto.png"
 
 members:
-  - name: "Juan"
-    surname: "Barraza"
-    institution: "LANL"
-    location: "United States"
   - name: "Nuria"
     surname: "Catalan Lasheras"
     institution: "CERN"
